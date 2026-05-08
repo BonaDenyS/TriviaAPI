@@ -1,4 +1,5 @@
 aniso8601>=9.0.1
+python-dotenv>=1.0.0
 Click>=8.0.0
 Flask>=2.0.0
 Flask-Cors>=3.0.10
